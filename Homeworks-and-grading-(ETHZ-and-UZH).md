@@ -1,7 +1,7 @@
 # Homeworks
 This course uses Github for submitting assignments.
-You should create a dedicated private repository with name ICS2018-solutions. E.g. [github.com/YOUR_NAME/ICS2018-solutions](github.com/YOUR_NAME/ICS2018-solutions). And add @Aelphy to collaborators.
-Assignment becomes submitted after sending email to [mikhailu@ethz.ch](mailto:mikhailu@ethz.ch) with the subject [ICS2018: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ICS2018-solutions/assignment_0](github.com/YOUR_NAME/ICS2018-solutions/assignment_0)
+You should create a dedicated private repository with name ICS2019-solutions. E.g. [github.com/YOUR_NAME/ICS2019-solutions](github.com/YOUR_NAME/ICS2019-solutions). And add @Aelphy to collaborators.
+Assignment becomes submitted after sending email to [mikhailu@ethz.ch](mailto:mikhailu@ethz.ch) with the subject [ICS2019: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ICS2019-solutions/assignment_0](github.com/YOUR_NAME/ICS2019-solutions/assignment_0)
 
 
 # Default deadlines
@@ -20,7 +20,7 @@ A fully and correctly implemented assignment yields 10 points (sometimes more, d
 
 ## Lateness penalty
 Assignments are subject deadlines and will yield less points if submitted past deadline.
-In particular, submissions past deadline will be penalized by __-1__ point per day.
+In particular, submissions past deadline will be penalized by __-10%__ points per day (full amount of points in the previous day).
 
 Homework can't yield negative amount of points, even if submitted 2 years past deadline.
 
