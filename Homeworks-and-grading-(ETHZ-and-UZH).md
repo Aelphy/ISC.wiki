@@ -20,7 +20,7 @@ A fully and correctly implemented assignment yields 10 points (sometimes more, d
 
 ## Lateness penalty
 Assignments are subject deadlines and will yield less points if submitted past deadline.
-In particular, submissions past deadline will be penalized by __-10%__ points per day (full amount of points in the previous day).
+In particular, submissions past deadline will be penalized by __-10%__ points per day (of full amount of points in the previous day).
 
 Homework can't yield negative amount of points, even if submitted 2 years past deadline.
 
