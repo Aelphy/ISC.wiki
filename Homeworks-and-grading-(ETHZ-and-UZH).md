@@ -1,7 +1,7 @@
 # Homeworks
 This course uses Github for submitting assignments.
-You should create a dedicated private repository with name ICS2019-solutions. E.g. [github.com/YOUR_NAME/ICS2019-solutions](github.com/YOUR_NAME/ICS2019-solutions). And add @Aelphy to collaborators.
-Assignment becomes submitted after sending email to [mikhailu@ethz.ch](mailto:mikhailu@ethz.ch) with the subject [ICS2019: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ICS2019-solutions/assignment_0](github.com/YOUR_NAME/ICS2019-solutions/assignment_0)
+You should create a dedicated private repository with name ISC2019-solutions. E.g. [github.com/YOUR_NAME/ISC2019-solutions](github.com/YOUR_NAME/ISC2019-solutions). And add @Aelphy to collaborators.
+Assignment becomes submitted after sending email to [mikhailu@ethz.ch](mailto:mikhailu@ethz.ch) with the subject [ISC2019: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2019-solutions/assignment_0](github.com/YOUR_NAME/ISC2019-solutions/assignment_0)
 
 
 # Default deadlines
