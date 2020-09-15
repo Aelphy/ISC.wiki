@@ -1,4 +1,4 @@
-Welcome to the ISC2019 wiki!
+Welcome to the ISC wiki!
 
 ### Do Androids Dream of Electric Sheep?
 
