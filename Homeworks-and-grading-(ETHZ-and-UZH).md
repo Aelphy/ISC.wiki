@@ -40,7 +40,7 @@ __Final grade__ is a sum of points devided by 10 and rounded down. You cannot ha
 
 ## Recommended trajectory
 
-There will be ~11 assignments worth 10 points (more if you go beyond basic part) and also an optional course project for ~40 points.
+There will be ~10 assignments worth 10 points (more if you go beyond basic part) and also an optional course project for ~40 points.
 
 It's ultimately your decision, but there are a few "recommended" course trajectories you may want to consider.
 
