@@ -1,7 +1,7 @@
 # Homeworks
 This course uses Github for submitting assignments.
-You should create a dedicated private repository with name ISC2022-solutions. E.g. [github.com/YOUR_NAME/ISC2022-solutions](github.com/YOUR_NAME/ISC2022-solutions). And add @Aelphy to collaborators.
-Assignment becomes submitted after sending email to [mikhailu@ethz.ch](mailto:mikhailu@ethz.ch) with the subject [ISC2022: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2022-solutions/assignment_0](github.com/YOUR_NAME/ISC2022-solutions/assignment_0)
+You should create a dedicated private repository with name ISC2023-solutions. E.g. [github.com/YOUR_NAME/ISC2023-solutions](github.com/YOUR_NAME/ISC2023-solutions). And add @Aelphy to collaborators.
+Assignment becomes submitted after sending email to [mikhailu@ethz.ch](mailto:mikhailu@ethz.ch) with the subject [ISC2023: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2023-solutions/assignment_0](github.com/YOUR_NAME/ISC2023-solutions/assignment_0)
 
 
 # Default deadlines
