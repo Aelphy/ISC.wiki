@@ -20,4 +20,4 @@ The frameworks can be easily installed on Mac OS and Linux. Windows installation
 
 If you so want, you can use any other framework for your projects, but we can't guarantee we'll be able to support it.
 
-Any issues concerning installation can just as well be sent to [this thread](https://github.com/Aelphy/ISC2018/issues/1).
+Any issues concerning installation can just as well be sent to [this thread](https://github.com/Aelphy/ISC/issues/1).
