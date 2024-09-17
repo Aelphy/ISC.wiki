@@ -1,7 +1,7 @@
 # Homeworks
 This course uses Github for submitting assignments.
-You should create a dedicated private repository with name ISC2023-solutions. E.g. [github.com/YOUR_NAME/ISC2023-solutions](github.com/YOUR_NAME/ISC2023-solutions). And add @Aelphy to collaborators.
-Assignment becomes submitted after sending email to [m.usvyatsov+ethz@gmail.com](mailto:m.usvyatsov+ethz@gmail.com) with the subject [ISC2023: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2023-solutions/assignment_0](github.com/YOUR_NAME/ISC2023-solutions/assignment_0)
+You should create a dedicated private repository with name ISC2024-solutions. E.g. [github.com/YOUR_NAME/ISC2024-solutions](github.com/YOUR_NAME/ISC2024-solutions). And add @Aelphy to collaborators.
+Assignment becomes submitted after sending email to [m.usvyatsov+ethz@gmail.com](mailto:m.usvyatsov+ethz@gmail.com) with the subject [ISC2024: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2024-solutions/assignment_0](github.com/YOUR_NAME/ISC2024-solutions/assignment_0)
 
 
 # Default deadlines
@@ -35,7 +35,7 @@ Yes, we know that <your_language/framework_name> is infinitely superior in all a
 
 ## Final grade
 
-__Final grade__ is a sum of points devided by 10 and rounded down. You cannot have a mark above 6. 
+__Final grade__ is a sum of points minus 10 divided by 10 and rounded down. You cannot have a mark above 6. 
 
 
 ## Recommended trajectory
@@ -45,7 +45,7 @@ There will be ~10 assignments worth 10 points (more if you go beyond basic part)
 It's ultimately your decision, but there are a few "recommended" course trajectories you may want to consider.
 
 ### Hacker's way 
- 1. Get through homeworks 1,2,4 (0 is optional) and 1-2 other of your choosing.
+ 1. Get through homeworks 1,2,4, (0 is optional) and 1-2 other of your choosing.
  2. Suggest or pick a project you really want to dive into.
  3. get 40-50 points from homeworks, 20+ from project for 6.
 
