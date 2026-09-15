@@ -1,7 +1,7 @@
 # Homeworks
 This course uses Github for submitting assignments.
 You should create a dedicated private repository with name ISC2026-solutions. E.g. [github.com/YOUR_NAME/ISC2026-solutions](github.com/YOUR_NAME/ISC2026-solutions). Add @Aelphy and @kartynnik to collaborators.
-Assignment becomes submitted after sending email to [m.usvyatsov+ethz@gmail.com](mailto:m.usvyatsov+ethz@gmail.com) or [m.usvyatsov+ethz@gmail.com](mailto:m.usvyatsov+ethz@gmail.com) with the subject [ISC2026: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2026-solutions/assignment_0](github.com/YOUR_NAME/ISC2026-solutions/assignment_0)
+Assignment becomes submitted after sending email to [m.usvyatsov+ethz@gmail.com](mailto:m.usvyatsov+ethz@gmail.com) or [m.usvyatsov+ethz@gmail.com](mailto:m.usvyatsov+ethz@gmail.com) (each assignment will specify which email to send to) with the subject [ISC2026: assignment\_N], where N is the number of assignment. In the body of this email there should be a link to a dedicated folder for this particular assignment. For the first assignment it would be: [github.com/YOUR_NAME/ISC2026-solutions/assignment_0](github.com/YOUR_NAME/ISC2026-solutions/assignment_0)
 
 
 # Default deadlines
