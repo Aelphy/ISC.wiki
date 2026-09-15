@@ -45,7 +45,7 @@ There will be ~10 assignments worth 10 points (more if you go beyond basic part)
 It's ultimately your decision, but there are a few "recommended" course trajectories you may want to consider.
 
 ### Hacker's way 
- 1. Get through homeworks 1,2,4, (0 is optional) and 1-2 other of your choosing.
+ 1. Get through homeworks 1,2,4, (0 is optional) and 2-3 other of your choosing.
  2. Suggest or pick a project you really want to dive into.
  3. get 40-50 points from homeworks, 20+ from project for 6.
 
